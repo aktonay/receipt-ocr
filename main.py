@@ -7,6 +7,8 @@ import pytesseract
 from imutils.perspective import four_point_transform
 
 
+import utils.transport
+import utils.session
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
